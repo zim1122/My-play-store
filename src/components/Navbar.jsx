@@ -1,7 +1,8 @@
 import React from "react";
-import logoImg from "../../assets/img//logo.png"
+import logoImg from "../assets/img/logo.png"
 import { FaGithub } from "react-icons/fa";
-import Link from "next/link";
+import Image from "next/image";
+import MyLink from "./shared/MyLink";
 
 const Navbar = () => {
   const navItems = [
@@ -14,7 +15,7 @@ const Navbar = () => {
       text: "Apps",
     },
     {
-      path: "/installedApps",
+      path: "/installation",
       text: "Installation",
     },
     {
@@ -26,12 +27,12 @@ const Navbar = () => {
   return (
     <nav className=" shadow">
       <div className="flex justify-between gap-4 items-center  py-[8px] container mx-auto">
-        <img src={logoImg} alt="" className="w-[50px]" />
+        <Image src={logoImg} alt="image" width={50} height={50} />
         <ul className="flex justify-between gap-2 items-center">
           {navItems.map((item, index) => (
-            <Link key={index} href={item.path}>
+            <MyLink key={index} href={item.path}>
               {item.text}
-            </Link>
+            </MyLink>
           ))}
 
           {/* 

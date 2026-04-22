@@ -1,6 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/shared/Navbar";
+import Navbar from "@/components/Navbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,8 +26,10 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col">
         <Navbar></Navbar>
-        {children}</body>
-        <h2 className="bg-purple-500 text-center py-7">Footer</h2>
+        {children}
+         <h2 className="bg-purple-500 text-center py-7">Footer</h2>
+        </body>
+      
     </html>
   );
 }
